@@ -81,11 +81,9 @@ Adobe XD · CorelDRAW · Adobe Creative Suite
 
 ## 🚀 Projects & Writing
 
-🔹 **Development Portfolio**: https://dev.jsdhami.com.np  
-
 🔹 **Technical & Research Writing**: https://blog.jsdhami.com.np  
 
-🔹 **Professional Profile**: https://www.jsdhami.com.np  
+🔹 **Personal Profile**: https://www.jsdhami.com.np  
 
 <hr/>
 
